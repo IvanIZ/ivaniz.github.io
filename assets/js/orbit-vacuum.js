@@ -1,6 +1,6 @@
 /*!
  * Orbit / homepage robot vacuum for Ninghan Zhong
- * Adapted from the standalone "Pip and Orbit" demo: 30% smaller, no face.
+ * Adapted from the standalone "Pip and Orbit" demo: about half the size, no face.
  * It roams the side margins and now and then drives over to circle the cursor.
  * Original SVG artwork, zero dependencies. Homepage (.nz-home) only.
  * It is drawn behind the page content, so it never covers text or takes clicks.
@@ -12,8 +12,8 @@
   if (!home || document.getElementById("nz-orbit")) return;
 
   const SETTINGS = {
-    size: 0.7, // 1 = the size in the original demo
-    minRadius: 28, // px; with less margin than this needs, the robot hides
+    size: 0.525, // 1 = the size in the original demo
+    minRadius: 21, // px; with less margin than this needs, the robot hides
     firstVisit: 5, // seconds before it may first visit the cursor
     visitEvery: [9, 18], // seconds between visits, picked at random
     stayOnSide: 0.7, // chance that a trip stays in the same margin
